@@ -20,6 +20,7 @@ import '../../features/proposals/presentation/screens/proposals_screen.dart';
 import '../../features/leaderboard/presentation/screens/leaderboard_screen.dart';
 import '../../features/profile/presentation/screens/profile_screen.dart';
 import '../../features/profile/presentation/screens/settings_screen.dart';
+import '../../features/profile/presentation/screens/legal_screen.dart';
 import '../../features/admin/presentation/screens/admin_screen.dart';
 
 import '../widgets/main_scaffold.dart';
@@ -60,6 +61,8 @@ final routerProvider = Provider<GoRouter>((ref) {
           StatefulShellBranch(routes: [
             GoRoute(path: '/profile',  builder: (_, __) => const ProfileScreen()),
             GoRoute(path: '/settings', builder: (_, __) => const SettingsScreen()),
+            GoRoute(path: '/privacy',  builder: (_, __) => const LegalScreen(type: LegalType.privacy)),
+            GoRoute(path: '/terms',    builder: (_, __) => const LegalScreen(type: LegalType.terms)),
           ]),
         ],
       ),

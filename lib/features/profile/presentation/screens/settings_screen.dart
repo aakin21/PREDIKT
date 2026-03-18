@@ -62,6 +62,16 @@ class SettingsScreen extends ConsumerWidget {
             title: 'Versiyon',
             subtitle: '1.0.0',
           ),
+          _SettingsTile(
+            icon: Icons.privacy_tip_outlined,
+            title: 'Gizlilik Politikası',
+            onTap: () => context.push('/privacy'),
+          ),
+          _SettingsTile(
+            icon: Icons.article_outlined,
+            title: 'Kullanım Koşulları',
+            onTap: () => context.push('/terms'),
+          ),
 
           const Divider(indent: AppSpacing.xl),
 
