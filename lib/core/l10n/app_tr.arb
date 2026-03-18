@@ -1,0 +1,62 @@
+{
+  "@@locale": "tr",
+  "appTitle": "PREDIKT",
+  "homeTitle": "Öne Çıkanlar",
+  "betYes": "Evet",
+  "betNo": "Hayır",
+  "coinBalance": "{count} Coin",
+  "@coinBalance": {
+    "placeholders": {
+      "count": { "type": "int", "format": "decimalPattern" }
+    }
+  },
+  "streakDays": "{days} Günlük Seri",
+  "@streakDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "adsLeft": "Bugün {count}/5 reklam kaldı",
+  "@adsLeft": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "proposalHint": "Ne tahmin etmek istersin? (min 10 karakter)",
+  "marketTab": "Piyasa",
+  "sellShares": "Share'lerimi Sat",
+  "buyShares": "Satın Al",
+  "cancelOrder": "İptal Et",
+  "askPrice": "Satış Fiyatı",
+  "availableShares": "Satılabilir Share",
+  "sharesInOrders": "Satışta",
+  "estimatedRevenue": "Tahmini Gelir",
+  "orderCreated": "Order oluşturuldu!",
+  "orderCancelled": "Order iptal edildi.",
+  "tradeSummary": "{shares} share {price} coin'den satıldı",
+  "@tradeSummary": {
+    "placeholders": {
+      "shares": { "type": "num", "format": "decimalPattern" },
+      "price": { "type": "num", "format": "decimalPattern" }
+    }
+  },
+  "dailyBonus": "Günlük Bonus",
+  "watchAd": "Reklam İzle",
+  "confirm": "Onayla",
+  "cancel": "İptal",
+  "loading": "Yükleniyor...",
+  "error": "Bir hata oluştu",
+  "retry": "Tekrar Dene",
+  "resultsWaiting": "Sonuç bekleniyor",
+  "signIn": "Giriş Yap",
+  "signUp": "Kayıt Ol",
+  "forgotPassword": "Şifremi Unuttum",
+  "logout": "Çıkış Yap",
+  "settings": "Ayarlar",
+  "language": "Dil",
+  "theme": "Tema",
+  "themeSystem": "Sistem",
+  "themeLight": "Açık",
+  "themeDark": "Koyu",
+  "deleteAccount": "Hesabı Sil"
+}

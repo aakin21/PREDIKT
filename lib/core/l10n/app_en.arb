@@ -1,0 +1,62 @@
+{
+  "@@locale": "en",
+  "appTitle": "PREDIKT",
+  "homeTitle": "Featured",
+  "betYes": "Yes",
+  "betNo": "No",
+  "coinBalance": "{count} Coins",
+  "@coinBalance": {
+    "placeholders": {
+      "count": { "type": "int", "format": "decimalPattern" }
+    }
+  },
+  "streakDays": "{days}-Day Streak",
+  "@streakDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "adsLeft": "{count}/5 ads left today",
+  "@adsLeft": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "proposalHint": "What would you like to predict? (min 10 chars)",
+  "marketTab": "Market",
+  "sellShares": "Sell My Shares",
+  "buyShares": "Buy",
+  "cancelOrder": "Cancel",
+  "askPrice": "Ask Price",
+  "availableShares": "Available Shares",
+  "sharesInOrders": "In Orders",
+  "estimatedRevenue": "Estimated Revenue",
+  "orderCreated": "Order created!",
+  "orderCancelled": "Order cancelled.",
+  "tradeSummary": "{shares} shares sold at {price} coins each",
+  "@tradeSummary": {
+    "placeholders": {
+      "shares": { "type": "num", "format": "decimalPattern" },
+      "price": { "type": "num", "format": "decimalPattern" }
+    }
+  },
+  "dailyBonus": "Daily Bonus",
+  "watchAd": "Watch Ad",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "loading": "Loading...",
+  "error": "Something went wrong",
+  "retry": "Retry",
+  "resultsWaiting": "Awaiting result",
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "forgotPassword": "Forgot Password",
+  "logout": "Log Out",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "deleteAccount": "Delete Account"
+}
