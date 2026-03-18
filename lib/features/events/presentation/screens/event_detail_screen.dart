@@ -4,6 +4,7 @@ import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_text_styles.dart';
 import '../../../../core/theme/app_spacing.dart';
 import '../../../betting/presentation/widgets/bet_bottom_sheet.dart';
+import '../../../comments/presentation/widgets/comments_section.dart';
 import '../../../market/presentation/widgets/order_book_tab.dart';
 import '../../providers/events_provider.dart';
 import '../widgets/probability_bar.dart';
@@ -26,13 +27,14 @@ class EventDetailScreen extends ConsumerWidget {
         }
 
         return DefaultTabController(
-          length: 2,
+          length: 3,
           child: Scaffold(
             appBar: AppBar(
               title: const Text('Tahmin Detayı'),
               bottom: const TabBar(
                 tabs: [
                   Tab(text: 'Tahmin'),
+                  Tab(text: 'Yorum'),
                   Tab(text: 'Piyasa'),
                 ],
                 labelColor: AppColors.primary600,
@@ -168,7 +170,12 @@ class EventDetailScreen extends ConsumerWidget {
                   ),
                 ),
 
-                // ── TAB 2: İkincil piyasa ─────────────────────────────
+                // ── TAB 2: Yorumlar ───────────────────────────────────
+                SingleChildScrollView(
+                  child: CommentsSection(eventId: event.id),
+                ),
+
+                // ── TAB 3: İkincil piyasa ─────────────────────────────
                 OrderBookTab(eventId: event.id, eventIsOpen: event.isOpen),
               ],
             ),
